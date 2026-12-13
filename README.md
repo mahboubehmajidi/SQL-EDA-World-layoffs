@@ -7,6 +7,6 @@ This project uses the cleaned table (⁠ layoffs_staging2 ⁠) from my data 
 
 ## What I analysed
 -  ⁠Biggest layoffs and companies that shut down completely
-- ⁠Total layoffs by company, industry, country, stage and year
+- ⁠Total layoffs by company, country, stage and year
 -  ⁠Month-by-month rolling total of layoffs (CTE + window function)
 -  ⁠Top 5 companies by layoffs each year (multiple CTEs + DENSE_RANK)
